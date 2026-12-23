@@ -1,6 +1,7 @@
 #include <iostream>
 
-int main() {
+int main()
+{
     std::cout << "Enter three numbers: ";
 
     int x{};
@@ -18,7 +19,7 @@ int main() {
      * int y{};
      * int z{};
      * std::cin >> x >> y >> z;
-     * 
+     *
      * Probably more concise this way.
      */
 

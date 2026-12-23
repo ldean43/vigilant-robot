@@ -1,0 +1,34 @@
+## Chapter 1 Summary
+
+- A **statement** is a type of instruction that causes the program to perform some action.
+- A **function** is a collection of statements that execute sequentially. Every C++ program must include a specail function named _main_. _main_ is the entry into a C++ program.
+- In programming, the name of a function, or object, type, template, etc. is called its **identifier**.
+- The rules that govern how elements of the C++ language are constructed are called **syntax**. A **syntax error** occurs when you violate the grammatical rules of the language.
+- Data is any information that can be moved, processed, or stored by a computer. A single piece of data is called a **value**.
+- A variable is a named piece of memory that can store values. To create a variable you need to use a **definition statement**. When the program is run, each defined variable is **instantiated**, which means it is assigned a memory address.
+- A **data type** tells the compiler thow to intepret a piece of data into a meaningful value.
+- **Copy assignment** can be used to assign an already created variable a value.
+- The process of specifying an initial value for an object is called **initialization**. The syntax used to initialize an object is called an **initializer**.
+- The 6 basic types of initialization:
+    - Default-initialization: `int x;`
+        - Results in garbage value.
+    - Copy-initialization: `int x = 5;`
+        - Copies value into variable.
+        - Narrowing conversions.
+    - Direct-initialization: `int x(5);`
+        - Narrowing conversions.
+    - Direct-list-initialization: `int x{5};`
+        - No narrowing conversions.
+    - Copy-list-initialization: `int x = {5};`
+        - No narrowing conversions.
+    - Value initialization: `int x{}`;
+        - Usually performs zero-initialization.
+- **std::cout** and `operator<<` allow us to output the result of an expression to the console.
+- **std::endl** outputs a new line, but also flushes the buffer. Prefer to use `'\n'`.
+- **std::cin** and `operator>>` allow us to get a value from the keyboard.
+- A variable that has not been given a value is an **unitialized variable**. Using a value from an unitialized variable results in **undefined behavior**.
+- C++ reserves **keywords**, that have special meaning within the langauge and cannot be used as identifiers.
+- A **literal** is a fixed value inserted directly into the source code.
+- An **operation** is aprocess involving zero or more input values, called **operands**. The specific operation to be performed is denoted by the provided **operator**.
+- An **expression** is a sequence of literals, variables, operators, and function calls that are evaluated to produce a single output value.
+- An **expression statement** is an expression that has been turned into a statement by placing a semicolon at the end.
